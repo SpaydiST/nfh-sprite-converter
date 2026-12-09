@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+Export/
+Export_converted*/
+kds1/
+*.pkl
+*.log
+*.zip
+*.rar
+convert_errors.txt
+smoke_output/
